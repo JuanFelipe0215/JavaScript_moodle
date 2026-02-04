@@ -1,0 +1,10 @@
+{
+  "products": [
+    {
+      "id": "e64c8c24-074e-4e1f-a961-db6e00b0ba78",
+      "name": "eggs",
+      "price": 2500,
+      "status": "activo"
+    }
+  ]
+}

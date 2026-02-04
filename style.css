@@ -1,0 +1,72 @@
+
+
+body {
+    background: linear-gradient(180deg, #f7f9fc 0%, #eef2f7 100%);
+}
+
+/* App container */
+.app-shell {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* Header */
+.app-header {
+    background: linear-gradient(135deg,
+            rgba(13, 110, 253, 0.10),
+            rgba(108, 117, 125, 0.06));
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.section-title {
+    letter-spacing: 0.2px;
+}
+
+.badge-soft {
+    background: rgba(13, 110, 253, 0.10);
+    color: #0d6efd;
+    border: 1px solid rgba(13, 110, 253, 0.18);
+    font-weight: 600;
+}
+
+/* Cards and inputs */
+.card {
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 12px;
+}
+
+.btn {
+    border-radius: 12px;
+}
+
+/* List styles */
+.list-group {
+    padding: 6px;
+    background: rgba(108, 117, 125, 0.04);
+    border-radius: 14px;
+}
+
+.list-group-item {
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    margin-bottom: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+}
+
+.meta-line {
+    font-size: 0.9rem;
+}
